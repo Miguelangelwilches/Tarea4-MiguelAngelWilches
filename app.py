@@ -113,7 +113,7 @@ que van desde 5.5 hasta más de 8.0 en la escala de Richter.
 st.divider()
 st.header(" 2. Distribución por Categoría de Magnitud")
 
-conteo = df['Categoria_Magnitud'].value_counts()
+conteo = df_filtrado['Categoria_Magnitud'].value_counts()
 st.bar_chart(conteo, use_container_width=True)
 
 st.info("""
@@ -156,7 +156,7 @@ st.divider()
 st.header(" 5. Profundidad vs. Magnitud")
 
 fig2, ax2 = plt.subplots(figsize=(10, 6))
-sns.scatterplot(x='Magnitude', y='Depth', data=df, alpha=0.5, color='#3498db', ax=ax2)
+sns.scatterplot(x='Magnitude', y='Depth', data=df_filtrado, alpha=0.5, color='#3498db', ax=ax2)
 ax2.set_xlabel('Magnitud')
 ax2.set_ylabel('Profundidad (km)')
 ax2.set_title('Relación entre Profundidad y Magnitud')

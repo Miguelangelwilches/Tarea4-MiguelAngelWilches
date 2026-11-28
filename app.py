@@ -7,8 +7,8 @@ from scipy import stats
 
 # Configuración de la página
 st.set_page_config(page_title="Terremotos Significativos", page_icon="🌍", layout="wide")
-st.title("🌍 Análisis de Terremotos Significativos")
-st.subheader("Datos registrados entre 1965 y 2016")
+st.title("🌍 Análisis de Sismos Significativos (1965–2016)")
+st.subheader("Datos de eventos sísmicos con magnitud igual o superior a 5.5")
 st.divider()
 
 # CARGA DE DATOS

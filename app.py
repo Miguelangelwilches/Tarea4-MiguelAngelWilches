@@ -40,7 +40,7 @@ def cargar_datos():
                  '5.8 - 6.1 (Moderado)',
                  '6.2 - 6.6 (Fuerte)', 
                  '≥ 6.7 (Muy fuerte)']
-    df['Categoria_Magnitud'] = pd.cut(df[col_magnitud], bins=bins, labels=etiquetas, include_lowest=True)
+   df['Categoria_Magnitud'] = pd.cut(df[col_magnitud], bins=bins, labels=etiquetas, right=False)
     
     # Buscar columna de fecha
     col_fecha = None

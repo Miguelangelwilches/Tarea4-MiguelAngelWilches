@@ -34,27 +34,26 @@ def cargar_datos():
             col_magnitud = col
             break
     
-   # Crear categorías de magnitud
-bins = [5.5, 5.8, 6.2, 6.7, np.inf]
-etiquetas = ['5.5 - 5.7 (Leve)',
-             '5.8 - 6.1 (Moderado)',
-             '6.2 - 6.6 (Fuerte)',
-             '≥ 6.7 (Muy fuerte)']
-df['Categoria_Magnitud'] = pd.cut(df[col_magnitud], bins=bins, labels=etiquetas, right=False)
-
+    # Crear categorías de magnitud
+    bins = [5.5, 5.8, 6.2, 6.7, np.inf]
+    etiquetas = ['5.5 - 5.7 (Leve)',
+                 '5.8 - 6.1 (Moderado)',
+                 '6.2 - 6.6 (Fuerte)',
+                 '≥ 6.7 (Muy fuerte)']
+    df['Categoria_Magnitud'] = pd.cut(df[col_magnitud], bins=bins, labels=etiquetas, right=False)
     
-   # Buscar columna de fecha
-col_fecha = None
-for col in df.columns:
-    if 'date' in col.lower() or 'fecha' in col.lower():
-        col_fecha = col
-        break
+    # Buscar columna de fecha
+    col_fecha = None
+    for col in df.columns:
+        if 'date' in col.lower() or 'fecha' in col.lower():
+            col_fecha = col
+            break
+    
+    if col_fecha:
+        df['Date'] = pd.to_datetime(df[col_fecha], errors='coerce')
+        df['Anio'] = df['Date'].dt.year
 
-if col_fecha:
-    df['Date'] = pd.to_datetime(df[col_fecha], errors='coerce')
-    df['Anio'] = df['Date'].dt.year
-
-return df, col_magnitud
+    return df, col_magnitud
 
 # Ejecutar carga
 df, col_magnitud = cargar_datos()

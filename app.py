@@ -105,7 +105,7 @@ with col4:
     st.metric("Magnitud mínima", f"{df_filtrado[col_magnitud].min():.1f}")
 
 st.info("""
-** Interpretación:** El conjunto de datos cuenta con 23,412 registros de sismos significativos 
+ Interpretación: El conjunto de datos cuenta con 23,412 registros de sismos significativos 
 registrados durante 52 años. La magnitud promedio es de aproximadamente 5.88, con valores 
 que van desde 5.5 hasta más de 8.0 en escala de magnitud sísmica.
 """)

@@ -57,6 +57,33 @@ def cargar_datos():
 
 # Ejecutar carga
 df, col_magnitud = cargar_datos()
+# --- FILTROS INTERACTIVOS ---
+st.header("Filtros")
+
+# Obtener valores únicos ordenados
+categorias = sorted(df['Categoria_Magnitud'].dropna().unique().tolist())
+categoria_seleccionada = st.selectbox("Selecciona una categoría de magnitud:", 
+                                       ["Todas"] + categorias)
+
+# Filtro por profundidad
+min_profundidad = float(df['Depth'].min())
+max_profundidad = float(df['Depth'].max())
+rango_profundidad = st.slider("Selecciona rango de profundidad (km):", 
+                              min_value=min_profundidad, 
+                              max_value=max_profundidad,
+                              value=(min_profundidad, max_profundidad))
+
+# Aplicar filtros
+df_filtrado = df.copy()
+
+if categoria_seleccionada != "Todas":
+    df_filtrado = df_filtrado[df_filtrado['Categoria_Magnitud'] == categoria_seleccionada]
+
+df_filtrado = df_filtrado[(df_filtrado['Depth'] >= rango_profundidad[0]) & 
+                          (df_filtrado['Depth'] <= rango_profundidad[1])]
+
+st.info(f"Mostrando {len(df_filtrado):,} de {len(df):,} registros totales")
+st.divider()
 
 # --- RESUMEN GENERAL ---
 st.success(f"✅ Datos cargados correctamente: {len(df):,} registros | Periodo: {df['Anio'].min():.0f} - {df['Anio'].max():.0f}")

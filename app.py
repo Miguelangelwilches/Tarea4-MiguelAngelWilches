@@ -163,9 +163,10 @@ ax2.set_title('Relación entre Profundidad y Magnitud')
 st.pyplot(fig2)
 
 st.info("""
-** Interpretación:** En este gráfico se observa la relación entre la profundidad 
-del sismo y su magnitud. No se aprecia una correlación fuerte, lo que indica que un 
-sismo puede ser fuerte tanto en la superficie como a gran profundidad.
+**Relación entre magnitud y profundidad:**
+El coeficiente de correlación entre magnitud y profundidad es de 0.02, un valor muy cercano a cero. Esto significa que prácticamente no hay una relación lineal entre ambas variables: saber a qué profundidad ocurrió un sismo no nos ayuda a predecir qué magnitud tuvo.
+
+⚠️ Aclaración importante: Esto NO demuestra que las variables sean completamente independientes, solo que no varían juntas de forma lineal. Podrían tener algún otro tipo de relación que este análisis no detecta.
 """)
 
 # --- SECCIÓN DE INTELIGENCIA ARTIFICIAL ---

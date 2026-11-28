@@ -96,7 +96,7 @@ st.header(" 1. Resumen del Conjunto de Datos")
 
 col1, col2, col3, col4 = st.columns(4)
 with col1:
-    st.metric("Total de registros", f"{len(df):,}")
+    st.metric("Total de registros", f"{len(df_filtrado):,}")
 with col2:
     st.metric("Magnitud promedio", f"{df[col_magnitud].mean():.2f}")
 with col3:

@@ -34,13 +34,14 @@ def cargar_datos():
             col_magnitud = col
             break
     
-    # Crear categorías de magnitud
-    bins = [5.5, 5.8, 6.2, 6.7, np.inf]
-    etiquetas = ['5.5 - 5.7 (Leve)', 
-                 '5.8 - 6.1 (Moderado)',
-                 '6.2 - 6.6 (Fuerte)', 
-                 '≥ 6.7 (Muy fuerte)']
-   df['Categoria_Magnitud'] = pd.cut(df[col_magnitud], bins=bins, labels=etiquetas, right=False)
+   # Crear categorías de magnitud
+bins = [5.5, 5.8, 6.2, 6.7, np.inf]
+etiquetas = ['5.5 - 5.7 (Leve)',
+             '5.8 - 6.1 (Moderado)',
+             '6.2 - 6.6 (Fuerte)',
+             '≥ 6.7 (Muy fuerte)']
+df['Categoria_Magnitud'] = pd.cut(df[col_magnitud], bins=bins, labels=etiquetas, right=False)
+
     
     # Buscar columna de fecha
     col_fecha = None

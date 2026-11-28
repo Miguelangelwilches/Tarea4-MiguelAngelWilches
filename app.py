@@ -107,7 +107,7 @@ with col4:
 st.info("""
 ** Interpretación:** El conjunto de datos cuenta con 23,412 registros de sismos significativos 
 registrados durante 52 años. La magnitud promedio es de aproximadamente 5.88, con valores 
-que van desde 5.5 hasta más de 8.0 en la escala de Richter.
+que van desde 5.5 hasta más de 8.0 en escala de magnitud sísmica.
 """)
 
 st.divider()
@@ -117,7 +117,7 @@ conteo = df_filtrado['Categoria_Magnitud'].value_counts()
 st.bar_chart(conteo, use_container_width=True)
 
 st.info("""
-** Interpretación:** La mayoría de los sismos registrados corresponden a la categoría 
+ Interpretación: La mayoría de los sismos registrados corresponden a la categoría 
 "Leve" (5.5 - 5.7), seguidos por los "Moderados". A medida que aumenta la magnitud, 
 la frecuencia disminuye, siendo los sismos "Muy fuertes" los menos comunes pero los 
 que tienen mayor impacto.
@@ -130,7 +130,7 @@ sismos_por_anio = df_filtrado.groupby('Anio').size()
 st.line_chart(sismos_por_anio, use_container_width=True)
 
 st.info("""
-** Interpretación:** El gráfico muestra la cantidad de sismos registrados cada año. 
+ Interpretación: El gráfico muestra la cantidad de sismos registrados cada año. 
 Se observa que la actividad sísmica ha variado a lo largo de las décadas, con algunos 
 periodos de mayor actividad que otros. Esto puede deberse tanto a cambios reales en 
 la actividad sísmica como a mejoras en la tecnología de detección a lo largo del tiempo.
@@ -147,7 +147,7 @@ ax.set_title('Histograma de Magnitudes')
 st.pyplot(fig)
 
 st.info("""
-** Interpretación:** La distribución de magnitudes se concentra principalmente entre 
+ Interpretación: La distribución de magnitudes se concentra principalmente entre 
 5.5 y 6.5, formando una distribución asimétrica hacia la derecha. Esto confirma que 
 los sismos de gran magnitud son eventos menos frecuentes.
 """)
@@ -163,7 +163,7 @@ ax2.set_title('Relación entre Profundidad y Magnitud')
 st.pyplot(fig2)
 
 st.info("""
-**Relación entre magnitud y profundidad:**
+Relación entre magnitud y profundidad:
 El coeficiente de correlación entre magnitud y profundidad es de 0.02, un valor muy cercano a cero. Esto significa que prácticamente no hay una relación lineal entre ambas variables: saber a qué profundidad ocurrió un sismo no nos ayuda a predecir qué magnitud tuvo.
 
 ⚠️ Aclaración importante: Esto NO demuestra que las variables sean completamente independientes, solo que no varían juntas de forma lineal. Podrían tener algún otro tipo de relación que este análisis no detecta.
@@ -178,13 +178,13 @@ st.subheader(" Bitácora de Actividades con IA")
 st.markdown("""
 | Actividad | Descripción |
 |---|---|
-| **Consulta inicial** | Solicitud de guía paso a paso para importar y analizar un conjunto de datos sísmicos en Google Colab |
-| **Carga de datos** | La IA proporcionó el código para importar el archivo CSV desde Kaggle y desde enlace directo en GitHub |
-| **Análisis descriptivo** | Se pidió apoyo para calcular e interpretar métricas como media, mediana, desviación estándar y coeficiente de variación |
-| **Matriz de correlación** | La IA ayudó a interpretar los valores de correlación entre variables, explicando la diferencia entre correlación y causalidad |
-| **Generación de gráficos** | Se solicitó código para visualizar distribuciones, tendencias temporales y relaciones entre variables |
-| **Resolución de errores** | La IA ayudó a identificar y corregir errores de nombres de columnas, rutas de archivos y formato de fechas |
-| **Construcción del Dashboard** | Apoyo en la estructura, diseño y desplazamiento de la aplicación en Streamlit Cloud |
+| Consulta inicial | Solicitud de guía paso a paso para importar y analizar un conjunto de datos sísmicos en Google Colab |
+| Carga de datos | La IA proporcionó el código para importar el archivo CSV desde Kaggle y desde enlace directo en GitHub |
+| Análisis descriptivo | Se pidió apoyo para calcular e interpretar métricas como media, mediana, desviación estándar y coeficiente de variación |
+| Matriz de correlación | La IA ayudó a interpretar los valores de correlación entre variables, explicando la diferencia entre correlación y causalidad |
+| Generación de gráficos | Se solicitó código para visualizar distribuciones, tendencias temporales y relaciones entre variables |
+| Resolución de errores | La IA ayudó a identificar y corregir errores de nombres de columnas, rutas de archivos y formato de fechas |
+| Construcción del Dashboard | Apoyo en la estructura, diseño y desplazamiento de la aplicación en Streamlit Cloud |
 """)
 
 st.subheader(" Ejemplo de Consulta Realizada")
@@ -231,18 +231,18 @@ with col_ia2:
 st.subheader(" Evaluación Crítica")
 
 st.success("""
-** Aciertos y utilidad de la IA:**
+ Aciertos y utilidad de la IA:
 - La IA aceleró el aprendizaje al explicar conceptos que costaba entender
 - Ayudó a identificar errores en el código que habrían tomado mucho tiempo solucionar
 - Ofreció diferentes formas de visualizar los datos, permitiendo elegir la más clara
 - Las interpretaciones sirvieron como guía pero siempre fueron verificadas con los propios datos
 
-** Limitaciones observadas:**
+ Limitaciones observadas:
 - En ocasiones la IA sugería rutas de archivo incorrectas que no funcionaban en el entorno de Streamlit
 - Algunos códigos debían adaptarse porque suponía nombres de columnas distintos a los reales
 - Siempre fue necesario verificar que los resultados tuvieran sentido lógico con el contexto del problema
 
-** Reflexión final:**
+ Reflexión final:
 > La Inteligencia Artificial es una herramienta poderosa, pero **no reemplaza el pensamiento crítico**. 
 > Es responsabilidad de quien la usa verificar, validar y entender cada resultado. En este trabajo, 
 > la IA funcionó como un tutor disponible en cualquier momento, guiando el proceso sin dar 
@@ -257,20 +257,20 @@ st.write("""
 A partir del análisis realizado con los datos de sismos significativos entre 1965 y 2016, 
 se pueden destacar las siguientes conclusiones:
 
-- **🔹 Predominan los sismos de magnitud moderada:** Más de la mitad de los eventos registrados 
+- 🔹 Predominan los sismos de magnitud moderada: Más de la mitad de los eventos registrados 
   tienen una magnitud entre 5.5 y 6.1, siendo los eventos extremos los menos frecuentes.
 
-- **🔹 Estabilidad en la actividad:** La cantidad anual de sismos ha mostrado cierta variación, 
+- 🔹 Estabilidad en la actividad: La cantidad anual de sismos ha mostrado cierta variación, 
   sin embargo, esto puede estar influenciado por una mejor cobertura de estaciones de monitoreo.
 
-- **🔹 No hay relación directa entre profundidad y magnitud:** Los sismos pueden ocurrir a 
+- 🔹 No hay relación directa entre profundidad y magnitud: Los sismos pueden ocurrir a 
   distintas profundidades independientemente de su intensidad.
 
-- **🔹 Importancia del monitoreo continuo:** Conocer el comportamiento histórico de los sismos 
+- 🔹 Importancia del monitoreo continuo: Conocer el comportamiento histórico de los sismos 
   ayuda a entender el riesgo sísmico y prepararse mejor ante eventos futuros.
 
->  *El análisis de datos sísmicos es fundamental para la prevención de desastres naturales 
-> y la seguridad de las comunidades en zonas de riesgo.*
+>  El análisis de datos sísmicos es fundamental para la prevención de desastres naturales 
+> y la seguridad de las comunidades en zonas de riesgo.
 """)
 
 st.divider()

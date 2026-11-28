@@ -86,7 +86,7 @@ st.info(f"Mostrando {len(df_filtrado):,} de {len(df):,} registros totales")
 st.divider()
 
 # --- RESUMEN GENERAL ---
-st.success(f"✅ Datos cargados correctamente: {len(df):,} registros | Periodo: {df['Anio'].min():.0f} - {df['Anio'].max():.0f}")
+st.success(f"✅ Datos cargados: {len(df):,} registros | Periodo: {int(df['Anio'].min())} - {int(df['Anio'].max())}")
 
 with st.expander("📋 Ver datos completos"):
     st.dataframe(df, use_container_width=True)

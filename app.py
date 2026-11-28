@@ -126,7 +126,7 @@ que tienen mayor impacto.
 st.divider()
 st.header(" 3. Evolución de Sismos por Año")
 
-sismos_por_anio = df.groupby('Anio').size()
+sismos_por_anio = df_filtrado.groupby('Anio').size()
 st.line_chart(sismos_por_anio, use_container_width=True)
 
 st.info("""
@@ -140,7 +140,7 @@ st.divider()
 st.header(" 4. Distribución de la Magnitud")
 
 fig, ax = plt.subplots(figsize=(10, 5))
-sns.histplot(df[col_magnitud], bins=30, kde=True, color='#2ecc71', ax=ax)
+sns.histplot(df_filtrado[col_magnitud], bins=30, kde=True, color='#2ecc71', ax=ax)
 ax.set_xlabel('Magnitud')
 ax.set_ylabel('Cantidad de sismos')
 ax.set_title('Histograma de Magnitudes')

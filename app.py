@@ -43,18 +43,18 @@ etiquetas = ['5.5 - 5.7 (Leve)',
 df['Categoria_Magnitud'] = pd.cut(df[col_magnitud], bins=bins, labels=etiquetas, right=False)
 
     
-    # Buscar columna de fecha
-    col_fecha = None
-    for col in df.columns:
-        if 'date' in col.lower() or 'fecha' in col.lower():
-            col_fecha = col
-            break
-    
-    if col_fecha:
-        df['Date'] = pd.to_datetime(df[col_fecha], errors='coerce')
-        df['Anio'] = df['Date'].dt.year
-    
-    return df, col_magnitud
+   # Buscar columna de fecha
+col_fecha = None
+for col in df.columns:
+    if 'date' in col.lower() or 'fecha' in col.lower():
+        col_fecha = col
+        break
+
+if col_fecha:
+    df['Date'] = pd.to_datetime(df[col_fecha], errors='coerce')
+    df['Anio'] = df['Date'].dt.year
+
+return df, col_magnitud
 
 # Ejecutar carga
 df, col_magnitud = cargar_datos()

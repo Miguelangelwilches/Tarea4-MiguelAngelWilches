@@ -25,12 +25,6 @@ Este proyecto presenta un análisis interactivo de terremotos significativos reg
 ##  Descripción
 Este proyecto presenta un análisis exploratorio de datos sísmicos registrados entre 1965 y 2016. El objetivo es comprender el comportamiento de los sismos, su distribución por magnitud, su relación con la profundidad y su evolución a lo largo del tiempo. Se desarrolló como parte del curso de Programación para el Análisis de Datos de la UNAD.
 
-##  Ver Dashboard en línea
-**👉 https://tarea4-miguelangelwilches.streamlit.app/**
-
-##  Captura de Pantalla
-*(Aquí pega una captura de pantalla de tu dashboard funcionando)*
-
 ##  Hallazgos Principales
 1. La mayoría de los sismos registrados tienen magnitudes entre 5.5 y 6.1; los eventos de gran magnitud son menos frecuentes.
 2. No existe una relación lineal fuerte entre la profundidad y la magnitud de los sismos.

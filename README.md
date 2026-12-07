@@ -4,10 +4,10 @@
 Este proyecto presenta un análisis interactivo de terremotos significativos registrados entre 1965 y 2016. Fue desarrollado como parte del curso de Análisis Exploratorio de Datos de la UNAD.
 
 ##  Ver Dashboard Publicado
- **[Haz clic aquí para verlo](https://share.streamlit.io/TU_ENLACE_AQUI)**
+ **[Haz clic aquí para verlo](https://www.google.com/url?q=https%3A%2F%2Ftarea4-miguelangelwilches-atgkmgsfi9rwrzptdy6gmn.streamlit.app)**
 
 ##  Captura de Pantalla
-*(Pega aquí una foto de tu dashboard funcionando)*
+![Captura del Dashboard](captura_dashboard.png)
 
 ##  Hallazgos Principales
 1. La mayoría de sismos son de magnitud leve a moderada; los más fuertes son menos frecuentes.
